@@ -1,0 +1,28 @@
+-- Top Winning Teams
+SELECT winner, COUNT(*) AS wins
+FROM matches
+GROUP BY winner
+ORDER BY wins DESC;
+
+-- Matches Per Season
+SELECT season, COUNT(*) AS matches
+FROM matches
+GROUP BY season;
+
+-- Top Cities Hosting Matches
+SELECT city, COUNT(*) AS matches
+FROM matches
+GROUP BY city
+ORDER BY matches DESC;
+
+-- Top Player of the Match Awards
+SELECT player_of_match, COUNT(*) AS awards
+FROM matches
+GROUP BY player_of_match
+ORDER BY awards DESC;
+
+-- Toss Winners
+SELECT toss_winner, COUNT(*) AS toss_wins
+FROM matches
+GROUP BY toss_winner
+ORDER BY toss_wins DESC;
